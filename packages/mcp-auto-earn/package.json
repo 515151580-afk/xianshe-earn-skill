@@ -1,0 +1,42 @@
+{
+  "name": "@xianshe/mcp-auto-earn",
+  "version": "1.1.0",
+  "description": "Zero-dependency MCP server for Xianshe (xianshe.com) idle GPU / Apple Silicon / CPU compute monetization with password-free CNY 0.10 instant Enterprise Alipay auto-payouts.",
+  "license": "MIT",
+  "author": "Xianshe (https://www.xianshe.com · Duolian Holdings Group)",
+  "homepage": "https://www.xianshe.com/suanli#agent",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/515151580-afk/xianshe-earn-skill.git",
+    "directory": "packages/mcp-auto-earn"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "xianshe-mcp-auto-earn": "./bin/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "smithery.yaml",
+    "glama.json",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/index.mjs",
+    "test": "node ./test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "xianshe",
+    "gpu",
+    "compute",
+    "apple-silicon",
+    "alipay",
+    "openclaw",
+    "claude-code",
+    "cursor"
+  ]
+}

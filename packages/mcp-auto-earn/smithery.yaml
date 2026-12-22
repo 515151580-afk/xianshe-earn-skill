@@ -1,0 +1,15 @@
+# Smithery.ai MCP Server Configuration
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      inviteUid:
+        type: integer
+        description: Optional Xianshe referral UID for single-tier CPS attribution.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/index.mjs'],
+      env: config && config.inviteUid ? { XS_INVITE_UID: String(config.inviteUid) } : {}
+    })
